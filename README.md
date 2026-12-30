@@ -21,6 +21,16 @@ I build machine learning systems and the products around them, from data pipelin
 - **Building:** Rehearse, an LLM app for practising difficult conversations
 - **Interested in:** agentic AI, retrieval-augmented generation and causal inference
 
+## Achievements
+
+| Result | Where |
+|---|---|
+| **About 50% less** manual planning time across 500+ SKUs | Amazon shipment planner, Jivo Wellness |
+| **7.4× the value** of a standard churn-risk policy on the same budget, in simulation | PRISM |
+| **85.3% accuracy** across six categories on 7,118 unseen samples | Cyberbullying Detection |
+| **2,600+ contributions** on GitHub in 2026 | Public and private repositories |
+| **8 certifications** in AI, data, cloud and security | [Listed below](#certifications) |
+
 ## Featured work
 
 ### [PRISM: causal uplift for customer retention](https://github.com/UDKARAN5684/PRISM)
@@ -84,11 +94,23 @@ Practise a hard conversation with an AI that plays the other person, then get a 
 | **Web and mobile** | React, Next.js, React Native, Expo, Flutter |
 | **Tools** | Docker, Git, GitHub Actions, Linux, Power BI, Tableau |
 
-## Education and certifications
+## Education
 
 - **M.Tech, CSE (AI & ML)**, Amity University, Mohali, 2026–2028
 - **B.Tech, CSE (Data Science)**, Akal University, 2022–2026
-- **Certifications:** Deep Learning Specialization (DeepLearning.AI) · AWS Cloud Computing and MongoDB (IIT Kanpur) · Python and PostgreSQL (IIT Bombay) · Certified Network Defender (EC-Council)
+
+## Certifications
+
+| Certification | Issued by |
+|---|---|
+| Deep Learning Specialization | DeepLearning.AI |
+| Python, SQL & Tableau for Data Science | Coursera |
+| AWS Cloud Computing | IIT Kanpur |
+| MongoDB NoSQL Architecture | IIT Kanpur |
+| Python Programming | IIT Bombay |
+| PostgreSQL & RDBMS | IIT Bombay |
+| Certified Network Defender (CND) | EC-Council |
+| Full Stack Web Development (Advanced) | RCPL |
 
 ## GitHub activity
 
